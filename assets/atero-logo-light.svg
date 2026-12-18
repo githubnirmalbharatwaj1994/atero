@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 88" role="img" aria-label="ATERO Workplace Furniture">
+  <g fill="#F6F5F2">
+    <!-- A (open geometric chevron) -->
+    <polygon points="10,56 34,14 43,14 67,56 58,56 38.5,22 19,56"/>
+    <!-- T -->
+    <path d="M84,14 H134 V21 H113 V56 H105 V21 H84 Z"/>
+    <!-- E -->
+    <path d="M154,14 H198 V21 H162 V31.5 H193 V38.5 H162 V49 H199 V56 H154 Z"/>
+    <!-- R -->
+    <path d="M220,14 H251 C260.5,14 267,19.2 267,27.5 C267,34.4 262.4,39.2 254.6,40.5 L268,56 H258 L245.5,41 H228 V56 H220 Z M228,21 V34 H249.5 C255,34 259,31.6 259,27.5 C259,23.4 255,21 249.5,21 Z"/>
+    <!-- O -->
+    <ellipse cx="316" cy="35" rx="28" ry="21" fill="none" stroke="#F6F5F2" stroke-width="7.2"/>
+  </g>
+  <text x="180" y="79" text-anchor="middle" font-family="Manrope, Inter, Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="6.5" fill="#F6F5F2">WORKPLACE FURNITURE</text>
+</svg>
