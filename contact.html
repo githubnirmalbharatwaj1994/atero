@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — ATERO Workplace Furniture</title>
+  <meta name="description" content="Contact ATERO for product enquiries, dealer partnerships, and collaborations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-logo" aria-label="ATERO Home">
+        <img src="assets/atero-logo.svg" alt="ATERO Workplace Furniture">
+      </a>
+      <nav aria-label="Primary navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="approach.html">Our Approach</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="partnerships.html">Partnerships</a></li>
+          <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-toggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-nav" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="products.html">Products</a></li>
+      <li><a href="approach.html">Our Approach</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="partnerships.html">Partnerships</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="tel:+918793145250" class="btn btn-primary" style="width:100%;">Call 8793145250</a>
+  </div>
+
+  <main>
+    <section class="page-banner bg-white">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+        <h1>Start a conversation.</h1>
+        <p>Reach out for product enquiries, dealer partnerships, architectural specifications, or manufacturing collaborations.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container grid-2" style="align-items: start; gap: 48px;">
+        <div>
+          <h2 style="font-size: 1.8rem; margin-bottom: 18px;">Direct Contact</h2>
+          <p style="color: var(--text-muted); margin-bottom: 28px;">Speak directly with the ATERO team by phone or WhatsApp.</p>
+          <div class="pillar-card" style="margin-bottom: 20px;">
+            <span class="product-num">PHONE / WHATSAPP</span>
+            <h3 style="margin: 6px 0 8px;"><a href="tel:+918793145250">+91 87931 45250</a></h3>
+            <a href="https://wa.me/918793145250" target="_blank" rel="noopener" class="text-link">Message on WhatsApp &rarr;</a>
+          </div>
+          <div class="pillar-card">
+            <span class="product-num">MARKET</span>
+            <h3 style="margin: 6px 0 6px;">India</h3>
+            <p>Serving office furniture dealers, architects, designers, and corporate buyers.</p>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <h2 style="font-size: 1.6rem; margin-bottom: 22px;">Business Enquiry</h2>
+          <form id="atero-contact-form">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" required>
+              </div>
+              <div class="form-group">
+                <label for="company">Company / Studio</label>
+                <input type="text" id="company">
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" required>
+              </div>
+              <div class="form-group">
+                <label for="enquiry-type">Enquiry Type *</label>
+                <select id="enquiry-type" required>
+                  <option value="Product">Product Enquiry</option>
+                  <option value="Dealer Partnership">Dealer Partnership</option>
+                  <option value="Architect/Designer">Architect / Designer</option>
+                  <option value="Manufacturing Partnership">Manufacturing Partnership</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Enquiry via WhatsApp</button>
+            <div id="form-feedback" class="form-feedback"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <img src="assets/atero-logo-light.svg" alt="ATERO Workplace Furniture">
+          <p>Contemporary furniture for the modern workplace. Thoughtfully designed. Intelligently engineered. Made accessible.</p>
+        </div>
+        <div>
+          <h4>Collection</h4>
+          <ul class="footer-links">
+            <li><a href="executive-desk.html">Executive Desk</a></li>
+            <li><a href="height-adjustable-workstation.html">Height-Adjustable Workstation</a></li>
+            <li><a href="meeting-table.html">Meeting Table</a></li>
+            <li><a href="collaboration-table.html">Collaboration Table</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul class="footer-links">
+            <li><a href="approach.html">Our Approach</a></li>
+            <li><a href="about.html">About ATERO</a></li>
+            <li><a href="partnerships.html">Partnerships</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Connect</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+918793145250">+91 87931 45250</a></li>
+            <li><a href="https://wa.me/918793145250" target="_blank" rel="noopener">WhatsApp Enquiry</a></li>
+            <li>India</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 ATERO Workplace Furniture. All rights reserved.</span>
+        <span>Designed for contemporary Indian workplaces.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
